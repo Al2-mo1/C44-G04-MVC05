@@ -1,0 +1,16 @@
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\bin\Debug\net8.0\Company.Route.BLL.deps.json
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\bin\Debug\net8.0\Company.Route.BLL.dll
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\bin\Debug\net8.0\Company.Route.BLL.pdb
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\bin\Debug\net8.0\Company.Route.DAL.dll
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\bin\Debug\net8.0\Company.Route.DAL.pdb
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.csproj.AssemblyReference.cache
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.AssemblyInfoInputs.cache
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.AssemblyInfo.cs
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.csproj.CoreCompileInputs.cache
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.sourcelink.json
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company..B3E3C443.Up2Date
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.dll
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\refint\Company.Route.BLL.dll
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\Company.Route.BLL.pdb
+E:\route\MVC\MVC Project\Company.Route\Company.Route.BLL\obj\Debug\net8.0\ref\Company.Route.BLL.dll
